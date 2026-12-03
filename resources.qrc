@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/shaders">
+        <file>Src/rightPage/stackPages/gradient_mask.frag.qsb</file>
+    </qresource>
+</RCC>

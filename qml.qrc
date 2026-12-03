@@ -1,0 +1,46 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Src/leftPage/LeftPage.qml</file>
+        <file>Src/rightPage/RightPage.qml</file>
+        <file>Src/playPage/PlayPage.qml</file>
+        <file>Src/musicApp/MusicApp.qml</file>
+        <file>Src/title/MaxAndMin.qml</file>
+        <file>Src/title/UserCommonSetting.qml</file>
+        <file>Src/title/Search.qml</file>
+        <file>Src/basic/BasicConfig.qml</file>
+        <file>Src/basic/qmldir</file>
+        <file>Src/loginPopups/LoginPopup.qml</file>
+        <file>Src/loginPopups/LoginByOtherMeansPopup.qml</file>
+        <file>Src/commonUI/CheckBox.qml</file>
+        <file>Src/rightPage/TopTitle.qml</file>
+        <file>Src/rightPage/stackPages/CloudMusicCherryPick.qml</file>
+        <file>Src/rightPage/stackPages/settings.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/Counter.qml</file>
+        <file>Src/commonUI/SplitLine.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/Common.qml</file>
+        <file>Src/commonUI/ComBox.qml</file>
+        <file>Src/commonUI/RadioButton.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/SystemConfig.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/Broadcast.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/MessageAndPrivate.qml</file>
+        <file>Src/commonUI/ShotCutTextField.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/ShotCut.qml</file>
+        <file>Src/commonUI/FolderSet.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/MusicLoad.qml</file>
+        <file>Src/commonUI/ColorSelect.qml</file>
+        <file>Src/rightPage/stackPages/gradient_mask.frag</file>
+        <file>Src/rightPage/stackPages/settingItems/DesktopSing.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/Tool.qml</file>
+        <file>Src/rightPage/stackPages/settingItems/AboutMusic.qml</file>
+        <file>Src/rightPage/stackPages/cloudMusicCherryPick/CherryPick.qml</file>
+        <file>Src/rightPage/stackPages/CherryPickItems/CarouselImage.qml</file>
+        <file>Src/rightPage/stackPages/CherryPickItems/OfficeSing.qml</file>
+        <file>Src/rightPage/stackPages/CherryPickItems/RecentMusic.qml</file>
+        <file>Src/rightPage/stackPages/CherryPickItems/HotBroadcast.qml</file>
+        <file>Src/rightPage/stackPages/CherryPickItems/SelectSoundBook.qml</file>
+        <file>Src/rightPage/stackPages/cloudMusicCherryPick/Rank.qml</file>
+        <file>Src/rightPage/stackPages/cloudMusicCherryPick/Singer.qml</file>
+        <file>Src/rightPage/stackPages/cloudMusicCherryPick/SingSquare.qml</file>
+    </qresource>
+</RCC>
